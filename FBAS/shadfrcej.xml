@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<shufflecheat>
+    <cheat desc="无限投币数" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x1F000D" value="0x63"/>
+        </option>
+    </cheat>
+    <cheat desc="无限时间" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x1F1AA2" value="0x18"/>
+            <parameter cpu="0" address="0x1F1AA3" value="0xFF"/>
+        </option>
+    </cheat>
+    <cheat desc="一击杀敌" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x1F2F8F" value="0x00"/>
+            <parameter cpu="0" address="0x1F331B" value="0x00"/>
+            <parameter cpu="0" address="0x1F36A7" value="0x00"/>
+        </option>
+    </cheat>
+    <cheat desc=" "/>
+	<cheat desc="[ 关掉后对敌人用一下投技就会正常 ]"/>
+    <cheat desc="无敌 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x1F220E" value="0x80"/>
+        </option>
+    </cheat>
+    <cheat desc="无限体力 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x1F215F" value="0x64"/>
+        </option>
+    </cheat>
+    <cheat desc="无限忍术 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+			<parameter cpu="0" address="0x140345" value="0x39"/>
+			<parameter cpu="0" address="0x1F20E8" value="0x10"/>
+            <parameter cpu="0" address="0x1F216F" value="0x09"/>
+        </option>
+    </cheat>
+    <cheat desc="连发 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x1F219D" value="0x00"/>
+        </option>
+    </cheat>
+	<cheat desc=" "/>
+	<cheat desc="[ 关掉后对敌人用一下投技就会正常 ]"/>
+    <cheat desc="无敌 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x1F259A" value="0x80"/>
+        </option>
+    </cheat>
+    <cheat desc="无限体力 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x1F24EB" value="0x64"/>
+        </option>
+    </cheat>
+    <cheat desc="无限忍术 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+			<parameter cpu="0" address="0x140399" value="0x39"/>
+			<parameter cpu="0" address="0x1F2474" value="0x10"/>
+            <parameter cpu="0" address="0x1F24FB" value="0x09"/>
+        </option>
+    </cheat>
+    <cheat desc="连发 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x1F2529" value="0x00"/>
+        </option>
+    </cheat>
+</shufflecheat>
