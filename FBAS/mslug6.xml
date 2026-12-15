@@ -1,0 +1,275 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<shufflecheat>
+    <cheat desc="[ 在关卡中按两次D+E键开启 ]"/>
+    <cheat desc="启用DEBUG菜单" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x38693C" value="0xFF"/>
+        </option>
+    </cheat>
+    <cheat desc="[ 等同于ディップ3第8项 ]"/>
+    <cheat desc="最大亮度" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x6E83E0" value="0xFF"/>
+            <parameter cpu="0" address="0x6E83E1" value="0xFF"/>
+            <parameter cpu="0" address="0x6E83E2" value="0xFF"/>
+            <parameter cpu="0" address="0x6E83E3" value="0xFF"/>
+        </option>
+    </cheat>
+    <cheat desc="选择底部显示" default="0">
+        <option desc="关闭"/>
+        <option desc="不显示">
+            <parameter cpu="0" address="0x2EF837" value="0x00"/>
+        </option>
+        <option desc="难度等级">
+            <parameter cpu="0" address="0x2EF837" value="0x01"/>
+        </option>
+        <option desc="投币或免费">
+            <parameter cpu="0" address="0x2EF837" value="0x02"/>
+        </option>
+        <option desc="都显示（仅独立投币口有效）">
+            <parameter cpu="0" address="0x2EF837" value="0x03"/>
+        </option>
+    </cheat>
+    <cheat desc="无限选难度时间" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0xE9F2F0" value="0x34"/>
+            <parameter cpu="0" address="0xE9F2F1" value="0x17"/>
+        </option>
+    </cheat>
+    <cheat desc="无限选人时间" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0xE9F2EC" value="0x34"/>
+            <parameter cpu="0" address="0xE9F2ED" value="0x17"/>
+        </option>
+    </cheat>
+    <cheat desc="无限关卡中选人时间" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x3D39F7" value="0x09"/>
+        </option>
+    </cheat>
+    <cheat desc="无限关卡时间" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x3FB939" value="0x60"/>
+        </option>
+    </cheat>
+    <cheat desc=" "/>
+    <cheat desc="[ 结算前须关闭，否则卡住 ]"/>
+    <cheat desc="救出俘虏数大于99 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0xE936B5" value="0x01"/>
+        </option>
+    </cheat>
+    <cheat desc="无限生命 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x3D3B07" value="0x63"/>
+        </option>
+    </cheat>
+    <cheat desc="选择当前武器 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="手枪">
+			<parameter cpu="0" address="0x3D3F29" value="0x00"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x00"/>
+        </option>
+        <option desc="S">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x02"/>
+        </option>
+        <option desc="R">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x03"/>
+        </option>
+        <option desc="F">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x04"/>
+        </option>
+        <option desc="H">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x05"/>
+        </option>
+        <option desc="L">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x06"/>
+        </option>
+        <option desc="强S">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x07"/>
+        </option>
+        <option desc="强R">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x08"/>
+        </option>
+        <option desc="强F">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x09"/>
+        </option>
+        <option desc="强H">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x0A"/>
+        </option>
+        <option desc="强L">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x0B"/>
+        </option>
+        <option desc="C">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x0C"/>
+        </option>
+        <option desc="I">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x0D"/>
+        </option>
+        <option desc="D">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x0E"/>
+        </option>
+        <option desc="G">
+			<parameter cpu="0" address="0x3D3F29" value="0x01"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x0F"/>
+        </option>
+        <option desc="2H">
+			<parameter cpu="0" address="0x3D3F29" value="0x02"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x12"/>
+        </option>
+        <option desc="Z">
+			<parameter cpu="0" address="0x3D3F29" value="0x00"/>
+            <parameter cpu="0" address="0x3D3F43" value="0x13"/>
+        </option>
+    </cheat>
+    <cheat desc="选择炸弹 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="手榴弹">
+            <parameter cpu="0" address="0x3D3F44" value="0x01"/>
+        </option>
+        <option desc="燃烧瓶">
+            <parameter cpu="0" address="0x3D3F44" value="0x02"/>
+        </option>
+    </cheat>
+    <cheat desc="无限炸弹 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x3D3F45" value="0x63"/>
+        </option>
+    </cheat>
+    <cheat desc="一直有金币奖励 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x3D3F5D" value="0x40"/>
+            <parameter cpu="0" address="0x3D3F5E" value="0x96"/>
+        </option>
+    </cheat>
+	<cheat desc=" "/>
+	<cheat desc="[ 结算前须关闭，否则卡住 ]"/>
+    <cheat desc="救出俘虏数大于99 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0xE936BD" value="0x01"/>
+        </option>
+    </cheat>
+    <cheat desc="无限生命 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x3D3C07" value="0x63"/>
+        </option>
+    </cheat>
+    <cheat desc="选择当前武器 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="手枪">
+			<parameter cpu="0" address="0x3D4019" value="0x00"/>
+            <parameter cpu="0" address="0x3D4033" value="0x00"/>
+        </option>
+        <option desc="S">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x02"/>
+        </option>
+        <option desc="R">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x03"/>
+        </option>
+        <option desc="F">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x04"/>
+        </option>
+        <option desc="H">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x05"/>
+        </option>
+        <option desc="L">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x06"/>
+        </option>
+        <option desc="强S">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x07"/>
+        </option>
+        <option desc="强R">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x08"/>
+        </option>
+        <option desc="强F">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x09"/>
+        </option>
+        <option desc="强H">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x0A"/>
+        </option>
+        <option desc="强L">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x0B"/>
+        </option>
+        <option desc="C">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x0C"/>
+        </option>
+        <option desc="I">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x0D"/>
+        </option>
+        <option desc="D">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x0E"/>
+        </option>
+        <option desc="G">
+			<parameter cpu="0" address="0x3D4019" value="0x01"/>
+            <parameter cpu="0" address="0x3D4033" value="0x0F"/>
+        </option>
+        <option desc="2H">
+			<parameter cpu="0" address="0x3D4019" value="0x02"/>
+            <parameter cpu="0" address="0x3D4033" value="0x12"/>
+        </option>
+        <option desc="Z">
+			<parameter cpu="0" address="0x3D4019" value="0x00"/>
+            <parameter cpu="0" address="0x3D4033" value="0x13"/>
+        </option>
+    </cheat>
+    <cheat desc="选择炸弹 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="手榴弹">
+            <parameter cpu="0" address="0x3D4034" value="0x01"/>
+        </option>
+        <option desc="燃烧瓶">
+            <parameter cpu="0" address="0x3D4034" value="0x02"/>
+        </option>
+    </cheat>
+    <cheat desc="无限炸弹 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x3D4035" value="0x63"/>
+        </option>
+    </cheat>
+    <cheat desc="一直有金币奖励 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x3D404D" value="0x40"/>
+            <parameter cpu="0" address="0x3D404E" value="0x96"/>
+        </option>
+    </cheat>
+</shufflecheat>

@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<shufflecheat>
+    <cheat desc="[ 选人完成后须立即关闭，否则卡住 ]"/>
+    <cheat desc="无限选人时间" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x00F338" value="0x0A"/>
+        </option>
+    </cheat>
+    <cheat desc="无限关卡时间" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x33F8DC" value="0x64"/>
+        </option>
+    </cheat>
+    <cheat desc=" "/>
+    <cheat desc="无限关卡中选人时间 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x336D06" value="0x0A"/>
+        </option>
+    </cheat>
+    <cheat desc="无限生命 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x336D08" value="0x05"/>
+        </option>
+    </cheat>
+    <cheat desc="无限体力 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x335FAC" value="0xC8"/>
+            <parameter cpu="0" address="0x336D0A" value="0xC8"/>
+        </option>
+    </cheat>
+    <cheat desc="无限七星玉 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x336D20" value="0x06"/>
+        </option>
+    </cheat>
+    <cheat desc="无限转生槽 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x33616C" value="0xB9"/>
+            <parameter cpu="0" address="0x33616E" value="0xB9"/>
+        </option>
+    </cheat>
+    <cheat desc="转生中转生槽不减 PL1" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x336D1A" value="0xB9"/>
+        </option>
+    </cheat>
+	<cheat desc=" "/>
+    <cheat desc="无限关卡中选人时间 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x336D4E" value="0x0A"/>
+        </option>
+    </cheat>
+    <cheat desc="无限生命 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x336D50" value="0x05"/>
+        </option>
+    </cheat>
+    <cheat desc="无限体力 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x336344" value="0xC8"/>
+            <parameter cpu="0" address="0x336D52" value="0xC8"/>
+        </option>
+    </cheat>
+    <cheat desc="无限七星玉 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x336D68" value="0x06"/>
+        </option>
+    </cheat>
+    <cheat desc="无限转生槽 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x336504" value="0xB9"/>
+            <parameter cpu="0" address="0x336506" value="0xB9"/>
+        </option>
+    </cheat>
+    <cheat desc="转生中转生槽不减 PL2" default="0">
+        <option desc="关闭"/>
+        <option desc="开启">
+            <parameter cpu="0" address="0x336D62" value="0xB9"/>
+        </option>
+    </cheat>
+</shufflecheat>
