@@ -65,11 +65,11 @@
     </CheatEntry>
     <CheatEntry>
       <ID>6</ID>
-      <Description>"中下方显示"</Description>
+      <Description>"底部显示"</Description>
       <DropDownList ReadOnly="1" DescriptionOnly="1">0:不显示
 1:难度等级
 2:投币或免费（默认）
-3:重叠显示
+3:都显示（仅独立投币口有效）
 </DropDownList>
       <ShowAsSigned>0</ShowAsSigned>
       <VariableType>Byte</VariableType>
@@ -80,11 +80,11 @@
     </CheatEntry>
     <CheatEntry>
       <ID>7</ID>
-      <Description>"停止选难度时间"</Description>
-      <DropDownList ReadOnly="1" DescriptionOnly="1">20:需要锁定
+      <Description>"选难度时间"</Description>
+      <DropDownList DescriptionOnly="1">5940:99
 </DropDownList>
       <ShowAsSigned>0</ShowAsSigned>
-      <VariableType>Byte</VariableType>
+      <VariableType>2 Bytes</VariableType>
       <Address>flycast.exe+1C725E0</Address>
       <Offsets>
         <Offset>0CE9F2F0</Offset>
@@ -92,11 +92,11 @@
     </CheatEntry>
     <CheatEntry>
       <ID>8</ID>
-      <Description>"停止选人时间"</Description>
-      <DropDownList ReadOnly="1" DescriptionOnly="1">20:需要锁定
+      <Description>"选人时间"</Description>
+      <DropDownList DescriptionOnly="1">5940:99
 </DropDownList>
       <ShowAsSigned>0</ShowAsSigned>
-      <VariableType>Byte</VariableType>
+      <VariableType>2 Bytes</VariableType>
       <Address>flycast.exe+1C725E0</Address>
       <Offsets>
         <Offset>0CE9F2EC</Offset>
@@ -222,6 +222,8 @@
         <CheatEntry>
           <ID>32</ID>
           <Description>"炸弹数"</Description>
+          <DropDownList DescriptionOnly="1">99:99
+</DropDownList>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>flycast.exe+1C725E0</Address>
@@ -232,6 +234,8 @@
         <CheatEntry>
           <ID>33</ID>
           <Description>"载具特殊武器弹数"</Description>
+          <DropDownList>99:99
+</DropDownList>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>flycast.exe+1C725E0</Address>
@@ -369,6 +373,8 @@
         <CheatEntry>
           <ID>34</ID>
           <Description>"炸弹数"</Description>
+          <DropDownList DescriptionOnly="1">99:99
+</DropDownList>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>flycast.exe+1C725E0</Address>
@@ -379,6 +385,8 @@
         <CheatEntry>
           <ID>35</ID>
           <Description>"载具特殊武器弹数"</Description>
+          <DropDownList DescriptionOnly="1">99:99
+</DropDownList>
           <ShowAsSigned>0</ShowAsSigned>
           <VariableType>Byte</VariableType>
           <Address>flycast.exe+1C725E0</Address>
