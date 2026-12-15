@@ -57,7 +57,7 @@
         </CheatEntry>
         <CheatEntry>
           <ID>8</ID>
-          <Description>"子弹时间槽"</Description>
+          <Description>"眩晕模式槽"</Description>
           <DropDownList DescriptionOnly="1">231:满
 </DropDownList>
           <ShowAsSigned>0</ShowAsSigned>
@@ -113,7 +113,7 @@
         </CheatEntry>
         <CheatEntry>
           <ID>13</ID>
-          <Description>"子弹时间槽"</Description>
+          <Description>"眩晕模式槽"</Description>
           <DropDownList DescriptionOnly="1">231:满
 </DropDownList>
           <ShowAsSigned>0</ShowAsSigned>
